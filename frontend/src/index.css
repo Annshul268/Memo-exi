@@ -1,0 +1,138 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+:root,
+[data-theme="obsidian"] {
+  --bg-canvas: #070a0d;
+  --bg-surface: #0d131a;
+  --bg-elevated: #121b24;
+  --bg-terminal: #06090c;
+  --border-subtle: #1c2834;
+  --border-strong: #273849;
+  --text-primary: #e6edf3;
+  --text-secondary: #93a4b8;
+  --text-muted: #627488;
+  --accent-primary: #10b981;
+  --accent-secondary: #06b6d4;
+  --accent-warn: #f59e0b;
+  --accent-danger: #f43f5e;
+  --grid-dot: rgba(16, 185, 129, 0.12);
+  --glow-soft: rgba(16, 185, 129, 0.14);
+}
+
+[data-theme="amber"] {
+  --bg-canvas: #0b0804;
+  --bg-surface: #140f08;
+  --bg-elevated: #1c150b;
+  --bg-terminal: #080603;
+  --border-subtle: #2e2212;
+  --border-strong: #47341a;
+  --text-primary: #f6e7cb;
+  --text-secondary: #c7ab7c;
+  --text-muted: #8a724d;
+  --accent-primary: #f59e0b;
+  --accent-secondary: #10b981;
+  --accent-warn: #fbbf24;
+  --accent-danger: #ef4444;
+  --grid-dot: rgba(245, 158, 11, 0.12);
+  --glow-soft: rgba(245, 158, 11, 0.15);
+}
+
+[data-theme="cyber"] {
+  --bg-canvas: #050811;
+  --bg-surface: #0a1020;
+  --bg-elevated: #101930;
+  --bg-terminal: #04060d;
+  --border-subtle: #1b2a4a;
+  --border-strong: #29406e;
+  --text-primary: #e2f1ff;
+  --text-secondary: #8ea9cc;
+  --text-muted: #5a7396;
+  --accent-primary: #06b6d4;
+  --accent-secondary: #34d399;
+  --accent-warn: #fbbf24;
+  --accent-danger: #fb7185;
+  --grid-dot: rgba(6, 182, 212, 0.14);
+  --glow-soft: rgba(6, 182, 212, 0.16);
+}
+
+[data-theme="paper"] {
+  --bg-canvas: #f5f7f9;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eef2f6;
+  --bg-terminal: #0d131a;
+  --border-subtle: #d5dde6;
+  --border-strong: #b6c3d1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-primary: #059669;
+  --accent-secondary: #0891b2;
+  --accent-warn: #d97706;
+  --accent-danger: #e11d48;
+  --grid-dot: rgba(5, 150, 105, 0.12);
+  --glow-soft: rgba(5, 150, 105, 0.10);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.font-display {
+  font-family: 'Space Grotesk', 'Inter', sans-serif;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(var(--grid-dot) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.surface-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+}
+
+/* React Flow subtle dark overrides */
+.react-flow__controls-button {
+  background: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+  border-bottom: 1px solid var(--border-subtle) !important;
+}
+.react-flow__controls-button svg {
+  fill: currentColor !important;
+}
+.react-flow__attribution {
+  display: none !important;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
